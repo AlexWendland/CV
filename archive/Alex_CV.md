@@ -11,6 +11,12 @@ header:
 
 ## Experience
 
+**Senior Software Engineer**
+  ~ Bloomberg
+  ~ 09/2027 - current
+
+- Working on the Risk factor model team which daily calculate the risk factors powering the PORT Bloomberg application.
+
 **Software Engineer**
   ~ Man Group
   ~ 07/2023 - 01/2026
@@ -70,7 +76,7 @@ University of Warwick, Coventry, UK
 
 ## Skills
 
-**Programming Languages:** Python, SQL, Typescript, C, LaTeX, Nix.
+**Programming Languages:** Python, Golang, SQL, Typescript, C, LaTeX, Nix.
 
 **Tools and Frameworks:** Pandas, Numpy, SQLAlchemy, FastAPI, Pydantic, Apache Arrow, Kubernetes, Terraform, Docker, Apache Iceberg, Snowflake, Azure Cloud, ArcticDB, MongoDB, Grafana, Prometheus, OpenTelemetry, Sentry, Kafka, Postgres, Ray, React, NextJS.
 

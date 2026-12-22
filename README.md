@@ -1,3 +1,13 @@
 # CV
 
-I currently generate my CV using the open source project [oh-my-cv](https://github.com/Renovamen/oh-my-cv). This takes the markdown in this file and renders to pdf via their [online editor](https://ohmycv.app).
+The CV source is `Alex_CV.yaml`, rendered to PDF with [rendercv](https://docs.rendercv.com/) using the `harvard` theme.
+
+To build it:
+
+```sh
+make
+```
+
+## Notes
+
+`archive/Alex_CV.md` is the previous source, written for [oh-my-cv](https://github.com/Renovamen/oh-my-cv) and its [online editor](https://ohmycv.app).

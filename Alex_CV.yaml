@@ -1,0 +1,98 @@
+cv:
+  name: Alex Wendland
+  location: New York, USA
+  email: a.p.wendland@gmail.com
+  website: https://awendland.co.uk
+  social_networks:
+    - network: GitHub
+      username: AlexWendland
+  sections:
+    experience:
+      - company: Bloomberg
+        position: Senior Software Engineer
+        location: New York, USA
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Member of the Risk Factor Models team, which calculates the daily risk factors powering Bloomberg PORT.
+          - Delivered a 10x speedup in the slowest component of the team's pipeline by migrating it to a pure Spark implementation.
+      - company: Man Group
+        position: Software Engineer
+        location: London, UK
+        start_date: 2023-07
+        end_date: 2026-01
+        highlights:
+          - Led a multi-team initiative to integrate LLM-powered code reviews in Bitbucket used by over 70 repos internally.
+          - Cut database costs by $340K/year by migrating to a horizontally scaled Apache Arrow Flight server handling 1 GB/s.
+          - Built an event-driven data quality framework on top of Kafka, Ray and Postgres with a front end in React. Adopted by 3 teams and deployed to over 50 datasets.
+          - Helped migrate the team's data platform to an Iceberg-backed lakehouse with a medallion architecture and a low-code custom EL framework, aiming to triple dataset onboarding from 50 to 150 per year.
+          - Boosted fund chargeback by $110K/year by implementing Snowflake cost monitoring.
+      - company: CC Data
+        position: Head of Data
+        location: London, UK
+        start_date: 2021-09
+        end_date: 2023-06
+        highlights:
+          - Reduced Azure cloud storage costs by 50% ($80K/year) through tiering policies, data format optimization, and retention strategies.
+          - Secured clients worth $80K/year by calculating historical and daily order book metrics on over 100TB of data using NumPy, Docker, and Azure Blob Storage.
+          - Expanded product range by researching, prototyping, and developing a blockchain data product to store, analyze, and standardize on-chain data.
+      - company: UK Government
+        position: Science and Engineering Leadership Scheme
+        location: London, UK
+        start_date: 2020-10
+        end_date: 2021-09
+        highlights:
+          - Managed high-profile scientific advice to the government in the [Advisory Council for the Misuse of Drugs](https://www.gov.uk/government/organisations/advisory-council-on-the-misuse-of-drugs) writing two 40+ page reports (e.g. [Advice on consumer cannabidiol](https://www.gov.uk/government/publications/acmd-advice-on-consumer-cannabidiol-cbd-products) and [Barriers to research](https://www.gov.uk/government/publications/consideration-of-barriers-to-research-part-1)).
+          - Facilitated social connection of remote civil servants using a JavaScript application backed by Google Sheets that scaled to four different organizations each with up to 600 users (still used as of 2024).
+      - company: University of Warwick
+        position: Researcher and Lecturer
+        location: Coventry, UK
+        start_date: 2015-09
+        end_date: 2020-09
+        highlights:
+          - Built a strong research portfolio, winning multiple academic awards, with publications in leading journals such as [Advances in Mathematics](https://www.sciencedirect.com/science/article/pii/S0001870818303347), [Annals of Applied Probability](https://projecteuclid.org/journals/annals-of-applied-probability/volume-32/issue-1/From-the-Bernoulli-factory-to-a-dice-enterprise-via-perfect/10.1214/21-AAP1679.short) and the [Journal of Graph Theory](http://onlinelibrary.wiley.com/doi/10.1002/jgt.22002/abstract).
+          - Worked with [Centre for Science and Policy](https://www.csap.cam.ac.uk/) (NLP), [Heathrow airport](https://www.heathrow.com/) (logistics modeling) and [Defence Science and Technology Laboratory](https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory) (AI safety).
+          - Award-winning teacher with experience in all levels and formats, from lecturing master's level courses to providing one-on-one support for underprivileged A-Level students.
+    education:
+      - institution: Georgia Institute of Technology
+        area: Computer Science
+        degree: MS
+        location: Atlanta, USA
+        start_date: 2023-09
+        end_date: 2026-08
+        highlights:
+          - 4.0 GPA.
+      - institution: University of Warwick
+        area: Mathematics
+        degree: PhD
+        location: Coventry, UK
+        start_date: 2015-09
+        end_date: 2020-03
+        highlights:
+          - Graph Theory, Group Theory, Algebra.
+      - institution: University of Warwick
+        area: Mathematics
+        degree: MMath
+        location: Coventry, UK
+        start_date: 2011-09
+        end_date: 2015-07
+        highlights:
+          - 1st Class Honors (top grade, 91% average).
+    skills:
+      - label: Programming Languages
+        details: Python, Golang, SQL, TypeScript, C, LaTeX, Nix.
+      - label: Tools and Frameworks
+        details: Pandas, NumPy, SQLAlchemy, FastAPI, Pydantic, Apache Arrow, Kubernetes, Terraform, Docker, Apache Iceberg, Snowflake, Azure Cloud, ArcticDB, MongoDB, Grafana, Prometheus, OpenTelemetry, Sentry, Kafka, Postgres, Ray, React, NextJS.
+      - label: Collaboration and productivity
+        details: JIRA, Bitbucket, GitHub, Confluence, Obsidian, Neovim, NixOS.
+design:
+  theme: harvard
+  page:
+    show_top_note: false
+    show_footer: false
+  header:
+    connections:
+      show_icons: true
+  templates:
+    education_entry:
+      degree_column: ''
